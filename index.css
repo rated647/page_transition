@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+}
+img {
+ width: 100%;
+height: 100%;
+object-fit: cover;
+
+}
+.container {
+  width: 100%;
+  height: 100%;
+}
+.nav {
+  padding: 3rem 7rem 0 7rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.nav .left h2 {
+  font-weight: 400;
+  padding-right: 10px;
+}
+
+.nav .right h2 {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.nav .right p {
+  font-size: 14px;
+}
+.intro {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.intro .hero {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8rem 7rem 0 7rem;
+  width: 100%;
+  transform: translateY(100%);
+}
+.intro .hero .left-hero {
+  width: 55%;
+}
+
+
+.intro .hero .left-hero h1 {
+ 
+ font-weight: 500;
+ line-height: 50px;
+}
+
+.intro .hero .right-hero {
+  width: 40%;
+}
+.slider{
+    position : fixed;
+    top : 0;
+    left : 0;
+    background-color: #18181A;
+    width : 100%;
+    height : 100%;
+    transform: translateY(100%);
+
+}
+
+.intro .hero .right-hero img {
+    border-radius: 10px;
+    width: 250px;
+
+  
+}
